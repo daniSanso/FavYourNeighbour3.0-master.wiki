@@ -1,0 +1,2 @@
+![Sign-up](https://drive.google.com/drive/folders/1IdH_DxWd4bMSxpsANeWniLsfOzBtIBU4)
+Esta ventana tiene los campos necesarios para darse de alta en la app. en caso de tener cuenta ya tienes un botón para volver al Login
