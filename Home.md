@@ -6,5 +6,5 @@ Esta aplicación conecta a los vecinos de una comunidad para que se puedan comun
 
 Contenido:
 1. [Login](https://github.com/daniSanso/FavYourNeighbour3.0-master/wiki/Login)
-2. 
+2. [https://github.com/daniSanso/FavYourNeighbour3.0-master/wiki/Sign-up](Sign-up)
 3. 
